@@ -1,0 +1,1 @@
+The client side of smart-mirror is described here.
